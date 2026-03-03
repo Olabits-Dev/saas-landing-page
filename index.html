@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PulseBoard — SaaS Landing Sample</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Nav -->
+  <header class="nav">
+    <a class="logo" href="#">
+      <span class="logo__mark" aria-hidden="true">◆</span>
+      <span class="logo__text">PulseBoard</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#how">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav__cta">
+      <button class="btn btn--ghost" id="openModalBtn">Request demo</button>
+      <a class="btn btn--primary" href="#pricing">Get started</a>
+      <button class="icon-btn" id="menuBtn" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <div class="drawer__head">
+        <div class="drawer__title">Menu</div>
+        <button class="icon-btn" id="closeDrawerBtn" aria-label="Close menu">✕</button>
+      </div>
+      <a href="#features" class="drawer__link">Features</a>
+      <a href="#how" class="drawer__link">How it works</a>
+      <a href="#pricing" class="drawer__link">Pricing</a>
+      <a href="#faq" class="drawer__link">FAQ</a>
+      <button class="btn btn--primary drawer__btn" id="drawerDemoBtn">Request demo</button>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="hero__content">
+        <span class="pill">New: Faster analytics reports</span>
+        <h1>Turn product data into decisions — in minutes.</h1>
+        <p>
+          PulseBoard helps teams track KPIs, revenue, and user activity with a clean dashboard,
+          exports, and automated alerts — built for speed and clarity.
+        </p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#pricing">Start free trial</a>
+          <button class="btn" id="openModalBtn2">View demo</button>
+        </div>
+
+        <div class="trust">
+          <div class="trust__item"><span class="dot"></span> No credit card</div>
+          <div class="trust__item"><span class="dot"></span> Cancel anytime</div>
+          <div class="trust__item"><span class="dot"></span> Secure by design</div>
+        </div>
+      </div>
+
+      <div class="hero__visual" aria-label="Product preview">
+        <div class="mock">
+          <div class="mock__top">
+            <div class="mock__dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mock__title">PulseBoard / Overview</div>
+          </div>
+
+          <div class="mock__grid">
+            <div class="mock__card">
+              <div class="mock__label">Revenue</div>
+              <div class="mock__value">$48,920</div>
+              <div class="mock__mini muted">+11.3% this month</div>
+            </div>
+            <div class="mock__card">
+              <div class="mock__label">Active Users</div>
+              <div class="mock__value">12,408</div>
+              <div class="mock__mini muted">+4.1% this week</div>
+            </div>
+            <div class="mock__chart">
+              <div class="mock__label">Trend</div>
+              <div class="bars" aria-hidden="true">
+                <span style="height:30%"></span><span style="height:52%"></span><span style="height:45%"></span>
+                <span style="height:72%"></span><span style="height:61%"></span><span style="height:80%"></span>
+                <span style="height:56%"></span><span style="height:68%"></span><span style="height:40%"></span>
+              </div>
+            </div>
+            <div class="mock__list">
+              <div class="mock__label">Recent events</div>
+              <ul class="list">
+                <li><span class="badge">Paid</span> Upgrade — Team plan</li>
+                <li><span class="badge badge--ghost">Alert</span> Spike in churn</li>
+                <li><span class="badge">Paid</span> Renewal — Pro plan</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="section__head">
+        <h2>Everything you need for daily reporting</h2>
+        <p class="muted">Pixel-perfect UI components ready for Figma-to-code workflows.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="card">
+          <h3>Responsive UI</h3>
+          <p class="muted">Mobile-first layouts using Grid/Flex for clean scaling.</p>
+        </article>
+        <article class="card">
+          <h3>Export & Share</h3>
+          <p class="muted">CSV exports and share links for stakeholders.</p>
+        </article>
+        <article class="card">
+          <h3>Accessible by default</h3>
+          <p class="muted">Semantic HTML, focus states, and clear contrast.</p>
+        </article>
+        <article class="card">
+          <h3>Fast performance</h3>
+          <p class="muted">Optimized CSS and minimal JS for quick load.</p>
+        </article>
+        <article class="card">
+          <h3>Reusable components</h3>
+          <p class="muted">Buttons, cards, pills, pricing blocks — consistent style system.</p>
+        </article>
+        <article class="card">
+          <h3>Easy integration</h3>
+          <p class="muted">Drop into React/Next.js or wire to any API.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="two-col">
+        <div>
+          <h2>Simple workflow</h2>
+          <p class="muted">
+            Convert Figma screens into production-ready HTML/CSS, then connect to your backend.
+          </p>
+          <ol class="steps">
+            <li><span>1</span> Break down Figma components</li>
+            <li><span>2</span> Build responsive layout + tokens</li>
+            <li><span>3</span> Hook up interactions + data</li>
+          </ol>
+        </div>
+
+        <div class="card callout">
+          <h3>What clients like</h3>
+          <ul class="check">
+            <li>Pixel-perfect spacing & typography</li>
+            <li>Clean code structure</li>
+            <li>Fast iteration & updates</li>
+            <li>Responsive across breakpoints</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="section__head">
+        <h2>Pricing</h2>
+        <p class="muted">Simple plans for startups and teams.</p>
+      </div>
+
+      <div class="pricing">
+        <article class="price card">
+          <h3>Starter</h3>
+          <div class="price__value">$0<span>/mo</span></div>
+          <ul>
+            <li>Basic dashboards</li>
+            <li>Email reports</li>
+            <li>Community support</li>
+          </ul>
+          <a class="btn" href="#">Choose Starter</a>
+        </article>
+
+        <article class="price card price--featured">
+          <div class="pill">Most popular</div>
+          <h3>Pro</h3>
+          <div class="price__value">$19<span>/mo</span></div>
+          <ul>
+            <li>Advanced analytics</li>
+            <li>Exports & integrations</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn--primary" href="#">Choose Pro</a>
+        </article>
+
+        <article class="price card">
+          <h3>Team</h3>
+          <div class="price__value">$49<span>/mo</span></div>
+          <ul>
+            <li>Unlimited members</li>
+            <li>Role-based access</li>
+            <li>Dedicated onboarding</li>
+          </ul>
+          <a class="btn" href="#">Choose Team</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="section__head">
+        <h2>FAQ</h2>
+        <p class="muted">Common questions from clients hiring for Figma-to-code work.</p>
+      </div>
+
+      <div class="faq">
+        <details class="card" open>
+          <summary>Do you deliver pixel-perfect conversion?</summary>
+          <p class="muted">Yes — spacing, typography, components, and breakpoints are matched carefully.</p>
+        </details>
+        <details class="card">
+          <summary>Can you integrate the UI into React/Next.js?</summary>
+          <p class="muted">Yes — I can build as static HTML/CSS or as reusable components.</p>
+        </details>
+        <details class="card">
+          <summary>Do you support animations?</summary>
+          <p class="muted">Yes — subtle transitions, hover states, and micro-interactions.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer__inner">
+        <div class="muted">© 2026 PulseBoard. UI sample for proposals.</div>
+        <div class="footer__links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__panel" role="document">
+      <div class="modal__head">
+        <div>
+          <div class="modal__title">Request a demo</div>
+          <div class="muted">I’ll reply with a quick plan + timeline.</div>
+        </div>
+        <button class="icon-btn" id="closeModalBtn" aria-label="Close modal">✕</button>
+      </div>
+
+      <form class="form" id="demoForm">
+        <label>
+          <span>Name</span>
+          <input required name="name" placeholder="Your name" />
+        </label>
+        <label>
+          <span>Email</span>
+          <input required type="email" name="email" placeholder="you@email.com" />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea required name="message" rows="4" placeholder="Tell me about your Figma screens…"></textarea>
+        </label>
+        <button class="btn btn--primary" type="submit">Send</button>
+        <p class="muted" id="formNote" style="margin:8px 0 0;"></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
